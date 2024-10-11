@@ -37,7 +37,9 @@ Um nicht mit dem Problem Schimmel in der eigenen Wohnung konfrontiert zu werden,
 Der Schimmel braucht zur Entstehung drei Komponenten:
 
 •	organischen Kohlenstoff (Tapete, Leim, Hausstaub …)
+
 •	Luftfeuchtigkeitswerte größer 75 %
+
 •	120 Stunden ununterbrochene Entwicklungszeit
 
 Fehlt nur einer der o.g. Faktoren, kommt es zu keiner Schimmelbildung. Ist Schimmel aufgetreten muss nach der Ursache gefragt werden.
@@ -53,11 +55,17 @@ Um eine relative Luftfeuchtigkeit in der Wohnung von kleiner als 50% (Heizperiod
 Richtig Heizen und Lüften heißt also:
 
 •	alle Räume abhängig von Funktion und Nutzung lüften, nach Luftfeuchte lüften
+
 •	ständig gekippte Fenster in der Heizperiode vermeiden
+
 •	Stoßlüften (Fenster voll geöffnet)
+
 •	beim Wäsche trocknen sehr oft lüften
+
 •	alle Räume gleichmäßig und kontinuierlich heizen
+
 •	Türen zu kühlen Räumen geschlossen halten
+
 •	Möbel nicht zu dicht an Außenwände stellen (5-10 cm Abstand) 
 
 
