@@ -25,14 +25,19 @@ Das dielektrische Messverfahren ermöglicht eine zerstörungsfreie Feuchtemessun
 ## Hinweise zur Wandtemperatur und zum Taupunkt
 Die Wandtemperatur wird zum Vergleich mit dem Taupunkt verwendet. Gemessen wird die Temperatur auf der raumzugewandten Oberfläche, dort wo die Wand fühlbar kalt ist oder dort wo ein Schimmelproblem vorliegt. Dies ist zumeist im Winter an Raumecken oder Kanten von Außenwänden der Fall. Zur Messung wird ein digitales Infrarot-Thermometer verwendet. 
 Bei der Taupunkttemperatur handelt sich um einen Wert, der sich aus der Wandtemperatur und der Raumluftfeuchte ergibt. Die Taupunkttemperatur wird häufig auch einfach nur als „Taupunkt“ bezeichnet. Der Taupunkt sollte immer über einen gesamten Tag also über 24 Stunden bewertet werden. Besonders in der Nacht wird durch die abgesenkte Raumtemperatur und die im Winter üblicherweise kälteren Nachttemperaturen die Wandtemperatur ebenfalls sinken. 
-Hinweise Raumluftfeuchte
+
+## Hinweise Raumluftfeuchte
+
 Das Wetter können wir nicht beeinflussen, jedoch das Klima in der Wohnung. Unser Wohlbefinden wird im Wesentlichen durch die Faktoren Temperatur, Feuchte und Zugluft beeinflusst. Aus diesem Grund ist es notwendig, über diese Faktoren und deren Zusammenhänge mehr zu wissen um ein angenehmes Wohnklima zu schaffen. Mit richtigem Lüften und Heizen wird die Luftqualität ganz einfach optimiert. Die Instrumente dazu sind das Fenster und der Thermostatkopf des Heizkörpers.
 Zunächst zu den Zusammenhängen der drei Faktoren Temperatur, Luftfeuchte und Wasserinhalt der Luft. Luft besitzt die Eigenschaft, bei niedrigen Temperaturen wenig Wasser in gasförmigem Zustand aufnehmen zu können, bei hohen Temperaturen dafür mehr. Die relative Luftfeuchtigkeit sagt nichts über den tatsächlichen Wasserinhalt der Luft aus. Sie gibt nur an, zu wie viel Prozent die Luft gesättigt ist. Um auf den Wasserinhalt der Luft schließen zu können, ist eine Bezugstemperatur notwendig. Dieser Zusammenhang ist sehr anschaulich in einem H-X-Diagramm dargestellt.
+
 Hier wird deutlich, dass z.B. die Raumluft bei 20°C und einer relativen Luftfeuchtigkeit von 50 % einen Wasserinhalt von 8,64 g/m³ hat. Wird diese Luft nun an einer kalten Oberfläche, z.B. eine ausgekühlte Wand oder Fensterscheibe abgekühlt, so steigt die relative Luftfeuchtigkeit an, der Wasserinhalt bleibt aber konstant. Hat z.B. die Innenoberfläche der Fensterscheibe eine Temperatur von =10°C, kommt es zur Schwitzwasserbildung (beschlagene Fenster), also zur Kondensation. Das entspricht einer Luftfeuchtigkeit von 100 %. Diese physikalischen Abläufe, laufen an jedem Ort nach dem gleichen Prinzip ab.
 
 Hilfreich für die Bewertung ist eine Art Normalklima-Festlegung der DIN 4108, T2 für Wohnbereiche im Winter. Im WL-Diagramm ist dieses Beispiel aufgeführt. Bei 20 °C Raumtemperatur und 50 % relativer Luftfeuchte liegt der Taupunkt bei 12,5 °C Wandtemperatur. Bei 80% relativer Luftfeuchte liegt die raumseitige Wandoberflächentemperatur bei mindestens 20 °C. Diese beiden Werte kann man als Richtwerte verwenden.
+
 Wandwerte unterhalb von 12,6 °C sind grundsätzlich als kritisch zu betrachten und sollten möglichst vermieden werden. Niedrigere Wandtemperaturen sollten im Wohnbereich nicht bestehen. 
-Gesund Wohnen – richtig Heizen und Lüften
+
+## Gesund Wohnen – richtig Heizen und Lüften
 Um nicht mit dem Problem Schimmel in der eigenen Wohnung konfrontiert zu werden, ist es notwendig, sich an bestimmte Grundsätze zu halten.
 Der Schimmel braucht zur Entstehung drei Komponenten:
 
@@ -69,5 +74,5 @@ Richtig Heizen und Lüften heißt also:
 •	Möbel nicht zu dicht an Außenwände stellen (5-10 cm Abstand) 
 
 
-Kann die Schimmelbildung durch Heizen und Lüften durch den Nutzer nicht abgestellt werden, ist der Einsatz der Projekt-Hardware ein Lösungsansatz. Nach Erfassung des Istzustandes kann über den Einsatz der Projekthardware entschieden werden. Der große Vorteil dabei ist, dass direkt an der Problemstelle geheizt und entfeuchtet wird und so die physikalischen Grenzwerte eingehalten werden. 
+Kann die Schimmelbildung durch Heizen und Lüften durch den Nutzer nicht abgestellt werden, ist der Einsatz zusätzlicher Hardware ein Lösungsansatz. Nach Erfassung des Istzustandes kann über den Einsatz zusätzlicher Maßnahmen, wie z.B einer Wandheizung, entschieden werden. Der große Vorteil dabei ist, dass direkt an der Problemstelle geheizt und entfeuchtet wird und so die physikalischen Grenzwerte eingehalten werden. 
 
