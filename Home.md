@@ -1,6 +1,6 @@
 ## Taupunktanzeige
 
-Mit den gestiegenen Heizkosten in den letzten Jahren und mangelhaft gedämmten Gebäuden hat auch die Schimmelbildung in Gebäuden deutlich zugenommen. Vielfach ist auch fehlerhaftes Nutzerverhalten zu beobachten. Die Diskussionen über richtiges Heizen und Lüften mit Nutzern sind mühselig und sehr oft ohne Erfolgsaussicht. Streit, Haftungsforderungen durch Versetzung der Verkehrssicherungpflicht, Mietminderung und hohe Sanierungskosten für den Gebäudeeigentümer sind die Folge.
+Mit den gestiegenen Heizkosten in den letzten Jahren und mangelhaft gedämmten Gebäuden hat auch die Schimmelbildung in Gebäuden deutlich zugenommen. Vielfach ist auch fehlerhaftes Nutzerverhalten zu beobachten. Die Diskussionen über richtiges Heizen und Lüften mit Nutzern sind mühselig und sehr oft ohne Erfolgsaussicht. Streit, Haftungsforderungen durch Verletzung der Verkehrssicherungpflicht, Mietminderung und hohe Sanierungskosten für den Gebäudeeigentümer sind die Folge.
 
 Die Lösung des Problems kann zunächst auf die physikalischen Ursachen reduziert werden. Die Erfassung der physikalischen Messwerte und der Einsatz modular erweiterbarer Technik sollen die Probleme abstellen. Die erfolgreiche Rückbildung von Schimmel in Gebäuden ist eine Herausforderung.
 
